@@ -1,0 +1,422 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CounselAI - AI Counselor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+====================================================== -->
+
+<nav class="ai-navbar">
+
+    <a href="/" class="ai-logo">
+        Counsel<span>AI</span>
+    </a>
+
+
+    <div class="ai-nav-links">
+
+        <a href="/">
+            Home
+        </a>
+
+        <a href="/#features">
+            Features
+        </a>
+
+        <a href="/#how-it-works">
+            How It Works
+        </a>
+
+        <a href="/#about">
+            About
+        </a>
+
+    </div>
+
+
+    <div class="chat-status-nav">
+
+        <span></span>
+
+        AI Counselor Online
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     CHAT PAGE
+====================================================== -->
+
+<main class="chat-page-wrapper">
+
+
+    <!-- =================================================
+         LEFT INTRO PANEL
+    ================================================== -->
+
+    <aside class="chat-info-panel">
+
+
+        <div class="ai-orb">
+
+            <div class="orb-inner">
+                ✦
+            </div>
+
+        </div>
+
+
+        <span class="chat-eyebrow">
+            AI COUNSELING ASSISTANT
+        </span>
+
+
+        <h1>
+
+            Let's find your
+
+            <span>
+                best-fit colleges.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Tell me a few details about your TNEA
+            profile and I'll generate personalized
+            college recommendations for you.
+
+        </p>
+
+
+        <div class="info-points">
+
+
+            <div>
+
+                <span class="info-check">
+                    ✓
+                </span>
+
+                Cutoff-based matching
+
+            </div>
+
+
+            <div>
+
+                <span class="info-check">
+                    ✓
+                </span>
+
+                Community-aware recommendations
+
+            </div>
+
+
+            <div>
+
+                <span class="info-check">
+                    ✓
+                </span>
+
+                District & branch filtering
+
+            </div>
+
+
+            <div>
+
+                <span class="info-check">
+                    ✓
+                </span>
+
+                Safe, Target & Dream options
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================================
+         CHAT CONTAINER
+    ================================================== -->
+
+    <section class="premium-chat-container">
+
+
+        <!-- =================================================
+             CHAT HEADER
+        ================================================== -->
+
+        <div class="premium-chat-header">
+
+
+            <div class="chat-bot-avatar">
+                ✦
+            </div>
+
+
+            <div class="chat-header-details">
+
+                <h2>
+                    TNEA Counselor
+                </h2>
+
+                <p>
+
+                    <span class="online-dot"></span>
+
+                    AI-powered college guidance
+
+                </p>
+
+            </div>
+
+
+            <div class="secure-label">
+
+                ✨ Smart Match
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             SCROLLABLE CHAT AREA
+        ================================================== -->
+
+        <div class="premium-chat-messages"
+             id="chatMessages">
+
+
+            <!-- =============================================
+                 INITIAL BOT MESSAGE
+            ============================================== -->
+
+            <div class="premium-message bot">
+
+
+                <div class="premium-avatar">
+                    ✦
+                </div>
+
+
+                <div class="premium-bubble">
+
+
+                    <div class="bubble-label">
+                        CounselAI
+                    </div>
+
+
+                    <p>
+                        Hi! 👋 Welcome to CounselAI.
+                    </p>
+
+
+                    <p>
+                        I'm here to help you discover
+                        colleges that match your TNEA
+                        profile.
+                    </p>
+
+
+                    <p>
+
+                        Let's start with something simple —
+                        <strong>
+                            what is your name?
+                        </strong>
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 RECOMMENDATION RESULTS
+
+                 IMPORTANT:
+                 This is INSIDE chatMessages.
+                 Therefore only this area scrolls.
+            ================================================== -->
+
+            <div class="recommendation-results"
+                 id="recommendationResults">
+
+
+                <!-- RESULTS HEADER -->
+
+                <div class="results-header">
+
+
+                    <div>
+
+                        <span class="results-eyebrow">
+
+                            AI RECOMMENDATIONS
+
+                        </span>
+
+
+                        <h2>
+
+                            Your Best-Fit Colleges
+
+                        </h2>
+
+
+                        <p>
+
+                            Personalized matches based on
+                            your TNEA profile.
+
+                        </p>
+
+                    </div>
+
+
+                    <span class="results-count"
+                          id="resultsCount">
+
+                        0 Colleges
+
+                    </span>
+
+
+                </div>
+
+
+
+                <!-- COLLEGE CARDS -->
+
+                <div class="college-results"
+                     id="collegeResults">
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             TYPING INDICATOR
+        ================================================== -->
+
+        <div class="typing-indicator"
+             id="typingIndicator">
+
+
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+
+
+            CounselAI is thinking...
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             INPUT AREA
+        ================================================== -->
+
+        <div class="premium-input-area">
+
+
+            <input
+
+                type="text"
+
+                id="userInput"
+
+                placeholder="Type your answer..."
+
+                autocomplete="off"
+
+            >
+
+
+            <button id="sendButton">
+
+                <span>
+                    ➤
+                </span>
+
+            </button>
+
+
+        </div>
+
+
+        <div class="input-hint">
+
+            Press <b>Enter</b> to send
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+====================================================== -->
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+</html>
+```
+

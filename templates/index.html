@@ -1,0 +1,792 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TNEA CounselAI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+====================================================== -->
+
+<nav class="ai-navbar">
+
+    <a href="#home"
+       class="ai-logo">
+
+        Counsel<span>AI</span>
+
+    </a>
+
+
+    <div class="ai-nav-links">
+
+        <a href="#home">
+            Home
+        </a>
+
+
+        <a href="#features">
+            Features
+        </a>
+
+
+        <a href="#how-it-works">
+            How It Works
+        </a>
+
+
+        <a href="#about">
+            About
+        </a>
+
+    </div>
+
+
+    <a href="/chatbot"
+       class="nav-cta">
+
+        Start Counseling →
+
+    </a>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO SECTION
+====================================================== -->
+
+<section class="ai-hero"
+         id="home">
+
+
+    <div class="hero-glow glow-one"></div>
+
+    <div class="hero-glow glow-two"></div>
+
+
+    <div class="hero-content">
+
+
+        <!-- AI STATUS -->
+
+        <div class="ai-status">
+
+            <span class="status-dot"></span>
+
+            AI COUNSELING ASSISTANT
+
+        </div>
+
+
+
+        <!-- MAIN HEADING -->
+
+        <h1>
+
+            Find Your
+            <span>Perfect College.</span>
+
+            <br>
+
+            Make Your TNEA
+            Journey Smarter.
+
+        </h1>
+
+
+
+        <!-- DESCRIPTION -->
+
+        <p class="hero-description">
+
+            Get personalized college recommendations
+            based on your cutoff, community, preferred
+            district and branch — powered by intelligent
+            data-driven guidance.
+
+        </p>
+
+
+
+        <!-- BUTTONS -->
+
+        <div class="hero-buttons">
+
+
+            <a href="/chatbot"
+               class="primary-btn">
+
+                🎓 Find My Colleges
+
+            </a>
+
+
+            <a href="#how-it-works"
+               class="secondary-btn">
+
+                Explore How It Works
+
+            </a>
+
+
+        </div>
+
+
+
+        <!-- TRUST STATS -->
+
+        <div class="hero-trust">
+
+
+            <div>
+
+                <strong>
+                    3,474+
+                </strong>
+
+                <span>
+                    Colleges & Records
+                </span>
+
+            </div>
+
+
+            <div class="trust-line"></div>
+
+
+            <div>
+
+                <strong>
+                    7
+                </strong>
+
+                <span>
+                    Community Categories
+                </span>
+
+            </div>
+
+
+            <div class="trust-line"></div>
+
+
+            <div>
+
+                <strong>
+                    AI
+                </strong>
+
+                <span>
+                    Smart Recommendations
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================================
+         AI PREVIEW CARD
+    ================================================== -->
+
+    <div class="hero-ai-card">
+
+
+        <!-- CARD HEADER -->
+
+        <div class="ai-card-top">
+
+
+            <div class="ai-mini-icon">
+                ✦
+            </div>
+
+
+            <div>
+
+                <strong>
+                    CounselAI
+                </strong>
+
+                <span>
+                    Recommendation Engine
+                </span>
+
+            </div>
+
+
+            <div class="online-badge">
+
+                ● Online
+
+            </div>
+
+        </div>
+
+
+
+        <div class="ai-card-line"></div>
+
+
+
+        <!-- GENERIC AI PREVIEW -->
+
+        <div class="student-preview">
+
+
+            <div class="preview-label">
+
+                AI RECOMMENDATION
+
+            </div>
+
+
+            <div class="preview-row">
+
+                <span>
+                    Your Profile
+                </span>
+
+                <strong>
+                    Personalized
+                </strong>
+
+            </div>
+
+
+            <div class="preview-row">
+
+                <span>
+                    Cutoff Matching
+                </span>
+
+                <strong>
+                    Smart
+                </strong>
+
+            </div>
+
+
+            <div class="preview-row">
+
+                <span>
+                    Preferences
+                </span>
+
+                <strong>
+                    Applied
+                </strong>
+
+            </div>
+
+
+            <div class="preview-row">
+
+                <span>
+                    Recommendations
+                </span>
+
+                <strong>
+                    AI Powered
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- AI THINKING -->
+
+        <div class="ai-thinking">
+
+
+            <span class="thinking-dot"></span>
+
+            <span class="thinking-dot"></span>
+
+            <span class="thinking-dot"></span>
+
+
+            AI is finding suitable colleges...
+
+        </div>
+
+
+
+        <!-- RESULT -->
+
+        <div class="mini-result">
+
+
+            <div class="mini-result-icon">
+                ✓
+            </div>
+
+
+            <div>
+
+                <strong>
+                    Smart Matching
+                </strong>
+
+                <span>
+                    Safe • Target • Dream
+                </span>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURES SECTION
+====================================================== -->
+
+<section class="features-section"
+         id="features">
+
+
+    <div class="section-heading">
+
+
+        <span>
+            WHY COUNSELAI
+        </span>
+
+
+        <h2>
+
+            Smarter decisions.
+            <br>
+
+            Better possibilities.
+
+        </h2>
+
+
+        <p>
+
+            Everything you need to make your
+            TNEA college selection easier.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="feature-grid">
+
+
+        <!-- FEATURE 01 -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-icon">
+                🧠
+            </div>
+
+
+            <span class="feature-number">
+                01
+            </span>
+
+
+            <h3>
+                AI-Powered Guidance
+            </h3>
+
+
+            <p>
+
+                Get personalized recommendations
+                instead of manually searching through
+                hundreds of colleges.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- FEATURE 02 -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-icon">
+                🎯
+            </div>
+
+
+            <span class="feature-number">
+                02
+            </span>
+
+
+            <h3>
+                Cutoff-Based Matching
+            </h3>
+
+
+            <p>
+
+                Your cutoff is compared with college
+                cutoff data to identify suitable
+                opportunities.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- FEATURE 03 -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-icon">
+                📍
+            </div>
+
+
+            <span class="feature-number">
+                03
+            </span>
+
+
+            <h3>
+                Personalized Results
+            </h3>
+
+
+            <p>
+
+                Filter recommendations according to
+                your preferred district, community
+                and engineering branch.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- FEATURE 04 -->
+
+        <div class="feature-card">
+
+
+            <div class="feature-icon">
+                📊
+            </div>
+
+
+            <span class="feature-number">
+                04
+            </span>
+
+
+            <h3>
+                Safe • Target • Dream
+            </h3>
+
+
+            <p>
+
+                Understand your options through
+                simple recommendation categories
+                designed for easier comparison.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     HOW IT WORKS
+====================================================== -->
+
+<section class="process-section"
+         id="how-it-works">
+
+
+    <div class="section-heading">
+
+
+        <span>
+            SIMPLE PROCESS
+        </span>
+
+
+        <h2>
+
+            From cutoff to
+            college in minutes.
+
+        </h2>
+
+
+        <p>
+
+            Just answer a few questions.
+            CounselAI handles the rest.
+
+        </p>
+
+
+    </div>
+
+
+
+    <div class="process-grid">
+
+
+        <!-- STEP 01 -->
+
+        <div class="process-card">
+
+
+            <div class="process-number">
+                01
+            </div>
+
+
+            <div class="process-icon">
+                👤
+            </div>
+
+
+            <h3>
+                Tell Us About You
+            </h3>
+
+
+            <p>
+                Enter your name and TNEA cutoff.
+            </p>
+
+
+        </div>
+
+
+
+        <div class="process-arrow">
+            →
+        </div>
+
+
+
+        <!-- STEP 02 -->
+
+        <div class="process-card">
+
+
+            <div class="process-number">
+                02
+            </div>
+
+
+            <div class="process-icon">
+                ⚙️
+            </div>
+
+
+            <h3>
+                Set Your Preferences
+            </h3>
+
+
+            <p>
+
+                Select community, district
+                and preferred branch.
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="process-arrow">
+            →
+        </div>
+
+
+
+        <!-- STEP 03 -->
+
+        <div class="process-card">
+
+
+            <div class="process-number">
+                03
+            </div>
+
+
+            <div class="process-icon">
+                ✨
+            </div>
+
+
+            <h3>
+                Get Recommendations
+            </h3>
+
+
+            <p>
+
+                Receive your personalized
+                college shortlist.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT / CTA
+====================================================== -->
+
+<section class="final-cta"
+         id="about">
+
+
+    <div class="cta-glow"></div>
+
+
+    <div class="cta-content">
+
+
+        <span>
+            READY TO BEGIN?
+        </span>
+
+
+        <h2>
+
+            Your college journey
+            starts here.
+
+        </h2>
+
+
+        <p>
+
+            Let CounselAI help you discover
+            colleges that match your profile.
+
+        </p>
+
+
+        <a href="/chatbot"
+           class="primary-btn large">
+
+            Start My Counseling
+
+            <span>
+                →
+            </span>
+
+        </a>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer class="ai-footer">
+
+
+    <div class="ai-logo">
+
+        Counsel<span>AI</span>
+
+    </div>
+
+
+    <p>
+
+        Smart TNEA college guidance powered by data
+        and AI-inspired recommendations.
+
+    </p>
+
+
+    <span>
+
+        © 2026 TNEA CounselAI
+
+    </span>
+
+
+</footer>
+
+
+</body>
+
+</html>
+```
+
